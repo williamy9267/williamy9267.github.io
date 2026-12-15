@@ -14,13 +14,12 @@ toc: false
 
 ## Presentations
 
-- [Mathematical Advances on Emerging Risks (MAER)](https://thomaspeyrat.github.io/Merida_2026.github.io/program.html), Universidad Autónoma de Yucatán, Mérida, Mexico, Nov. 2026\
-  *When Should a Human Take Back Control? Optimal Delegation under Turbulent AI Risk* (flash talk)
+- [Mathematical Advances on Emerging Risks (MAER)](https://thomaspeyrat.github.io/Merida_2026.github.io/program.html), Universidad Autónoma de Yucatán, Mérida, Mexico, Nov. 2026
 
-- Workshop `Stochastic control of Hawkes-driven dynamical systems with applications to cyber risk managemen', Banff International Research Station, Banff, Jul. 2026
+- [Stochastic Control of Hawkes-Driven Dynamical Systems with Applications to Cyber Risk Management](https://www.birs.ca/events/2026/focussed-research-groups/26frg015), Banff International Research Station, Banff, Canada, Jul. 2026
 
-- Workshop `Stochastic control and reinforcement learning', Centre International de Rencontres Mathematiques, Marseille, Jul. 2026
+- [Stochastic Control and Reinforcement Learning](https://conferences.cirm-math.fr/3697.html), Centre International de Rencontres Mathématiques, Marseille, France, Jul. 2026
 
-- XIII Bachelier World Congress of the Bachelier Finance Society, University of Bologna, Bologna, Jun. 2026
+- [XIII Bachelier World Congress of the Bachelier Finance Society](https://eventi.unibo.it/bachelier/), University of Bologna, Bologna, Italy, Jun. 2026
 
-- Berkeley–Columbia Meeting in Engineering and Statistics, University of California, Berkeley, Oct. 2025.
+- [Berkeley–Columbia Meeting in Engineering and Statistics](https://sites.google.com/berkeley.edu/berkeleycolumbia25/home), University of California, Berkeley, USA, Oct. 2025
