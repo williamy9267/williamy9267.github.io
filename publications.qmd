@@ -3,14 +3,17 @@ title: "Publications"
 toc: false
 ---
 
-## Preprint
+## Journal Articles
 
-- **Haoze Yan**, Julien Roze, Ved Upadhyay, Unal Tatar, Thibaut Mastrolia. [*When Should a Human Take Back Control? Optimal Delegation under Turbulent AI Risk.*](https://arxiv.org/abs/2609.32083) arxiv:2609.32083, 2026.
+- Thibaut Mastrolia and **Haoze Yan**. [*Agency Problems and Adversarial Bilevel Optimization under Uncertainty and Cyber Threats.*](https://epubs.siam.org/doi/10.1137/25M1814396)\
+  SIAM Journal on Control and Optimization (SICON), **64**(6), 4520–4554 (2026).\
+  Published online December 14, 2026 · [DOI 10.1137/25M1814396](https://doi.org/10.1137/25M1814396) · [arXiv:2505.08989](https://arxiv.org/abs/2505.08989)
+
+## Preprints {#preprint}
+
+- **Haoze Yan**, Julien Roze, Ved Upadhyay, Unal Tatar, Thibaut Mastrolia. [*When Should a Human Take Back Control? Optimal Delegation under Turbulent AI Risk.*](https://arxiv.org/abs/2609.32083) arXiv:2609.32083, 2026.
 
 - Tomasz R. Bielecki, Thibaut Mastrolia, **Haoze Yan**. [*Continuous-Time Reinforcement Learning for Controlled Hawkes Jump-Diffusions.*](https://arxiv.org/abs/2608.19151) arXiv:2608.19151, 2026.
-
-- Thibaut Mastrolia, **Haoze Yan**.  [*Agency Problems and Adversarial Bilevel Optimization under Uncertainty and Cyber Threats.*](https://arxiv.org/abs/2505.08989)  arXiv:2505.08989, 2025. Accepted for SICON.
-
 
 ## Presentations
 
